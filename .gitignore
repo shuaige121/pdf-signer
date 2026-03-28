@@ -1,0 +1,14 @@
+# Signature images (sensitive - user must provide their own)
+assets/signatures/*.png
+assets/signatures/*.jpg
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# Output
+output/
+已签署/
